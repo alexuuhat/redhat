@@ -1,0 +1,11 @@
+[baseos]
+name=BaseOS
+baseurl=file:///mnt/dvd/BaseOS
+enabled=1
+gpgcheck=0
+
+[appstream]
+name=AppStream
+baseurl=file:///mnt/dvd/AppStream
+enabled=1
+gpgcheck=0
